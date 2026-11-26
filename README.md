@@ -1,6 +1,11 @@
 # 《人工智能通识课讲义》学生随书资源
 
-[直接下载学生随书资源 ZIP](https://raw.githubusercontent.com/jhq1911/AISimpleBook-resources/main/student-resources-2026-11-25.zip)（约 1.8 MB），也可打开[仓库内的 ZIP 文件](./student-resources-2026-11-25.zip)。本包对应 2026 年 11 月 25 日送审稿，教材共七章三十节，学生手册含 34 项实验。如果链接打开的是文件详情页，点击文件旁的下载按钮，保存整个 ZIP。
+本包对应 2026 年 11 月 25 日送审稿，含 34 项实验，压缩包约 1.8 MB。以下两个地址提供同一份文件。
+
+- [国内下载（Gitee）](https://gitee.com/jhq1911/AISimpleBook-resources/raw/main/student-resources-2026-11-25.zip)
+- [备用下载（GitHub）](https://raw.githubusercontent.com/jhq1911/AISimpleBook-resources/main/student-resources-2026-11-25.zip)
+
+也可打开[仓库内的 ZIP 文件](./student-resources-2026-11-25.zip)，点击文件旁的下载按钮。
 
 将 ZIP 完整解压到自己的课程文件夹，双击最外层的 **开始使用.html**。不要在压缩软件的预览窗口里做实验，网页需要从旁边的文件夹读取材料。
 
