@@ -1,6 +1,6 @@
 # 《人工智能通识课讲义》学生随书资源
 
-下载后可打开学生实验手册，按实验号找到 34 项实验的操作步骤、案例原件和练习网页。任选一个地址下载，文件约 1.8 MB。
+下载后可打开学生实验手册，按实验号找到 34 项实验的操作步骤、75幅实操截图、案例原件和练习网页。任选一个地址下载。
 
 - [国内下载（Gitee）](https://gitee.com/jhq1911/AISimpleBook-resources/raw/main/student-resources-2026-11-25.zip)
 - [备用下载（GitHub）](https://raw.githubusercontent.com/jhq1911/AISimpleBook-resources/main/student-resources-2026-11-25.zip)
